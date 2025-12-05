@@ -1,3 +1,11 @@
+# datos de alumnos y grupos
+email_aliases.json
+excluded_branches.json
+groups_to_analyze.json
+weights_config.json
+out/
+repos/
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]

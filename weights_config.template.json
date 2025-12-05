@@ -1,0 +1,46 @@
+{
+    "descriptions": {
+        "regularidad": "Mide la consistencia y distribución temporal de los commits",
+        "integracion": "Mide la participación en merges y trabajo colaborativo",
+        "aportacion": "Mide la cantidad de código aportado (líneas y commits)",
+        "profundidad": "Mide la complejidad del trabajo (líneas por archivo)",
+        "score_total": "Puntuación final ponderada de todas las métricas"
+    },
+    "weights": {
+        "regularidad": 0.25,
+        "integracion": 0.25,
+        "aportacion": 0.25,
+        "profundidad": 0.25
+    },
+    "targets": {
+        "target_days": 7,
+        "target_merges": 1
+    },
+    "thresholds": {
+        "regularidad": {
+            "excellent": 85,
+            "good": 70,
+            "warning": 40
+        },
+        "aportacion": {
+            "excellent": 85,
+            "good": 60,
+            "warning": 20
+        },
+        "integracion": {
+            "excellent": 80,
+            "good": 50,
+            "warning": 20
+        },
+        "profundidad": {
+            "excellent": 80,
+            "good": 50,
+            "warning": 25
+        },
+        "score_total": {
+            "excellent": 90,
+            "good": 75,
+            "warning": 60
+        }
+    }
+}

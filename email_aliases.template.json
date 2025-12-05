@@ -1,0 +1,26 @@
+{
+  "aliases": {
+    "ejemplo@alumno1.com": {
+      "primary_email": "ejemplo@alumno1.com",
+      "alias_emails": [
+        "ejemplo@gmail.com",
+        "ejemplo@personal.com"
+      ],
+      "name": "Estudiante Ejemplo 1"
+    },
+    "ejemplo2@alumno.com": {
+      "primary_email": "ejemplo2@alumno.com",
+      "alias_emails": [
+        "ejemplo2@hotmail.com"
+      ],
+      "name": "Estudiante Ejemplo 2"
+    }
+  },
+  "description": "Archivo de unificación de emails. Define el email principal de cada alumno y sus alias.",
+  "instructions": {
+    "uso": "Añade una entrada por cada alumno que tenga múltiples emails",
+    "primary_email": "Email principal que aparecerá en los reportes",
+    "alias_emails": "Lista de emails alternativos del mismo alumno",
+    "name": "Nombre del alumno (opcional, se sobreescribe si existe en alumnos.csv)"
+  }
+}
